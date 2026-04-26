@@ -1,0 +1,29 @@
+# Local env (never commit — templates stay as *.env.example)
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+backend/.env
+frontend/.env
+
+# AWS deploy files (real + example copies)
+deploy/aws.*
+deploy/*.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / frontend build
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Keys
+*.pem
+*.key
+id_rsa
+id_ed25519
