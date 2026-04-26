@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+motor
+pydantic
+pydantic-settings
+httpx
+python-dotenv
+openai
+PyJWT[crypto]

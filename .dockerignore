@@ -1,0 +1,21 @@
+.git
+.gitignore
+**/.DS_Store
+**/.env
+# Deploy env files (never ship secrets in build context)
+deploy/*.env
+**/*.pem
+**/*.key
+id_rsa
+id_ed25519
+**/.venv
+**/__pycache__
+**/*.pyc
+**/node_modules
+**/dist
+**/.pytest_cache
+**/.mypy_cache
+**/.ruff_cache
+**/coverage
+**/.cursor
+**/terminals
