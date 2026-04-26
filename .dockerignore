@@ -2,7 +2,8 @@
 .gitignore
 **/.DS_Store
 **/.env
-# Deploy env files (never ship secrets in build context)
+# AWS deploy files (never ship in build context)
+deploy/aws.*
 deploy/*.env
 **/*.pem
 **/*.key
